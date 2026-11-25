@@ -23,6 +23,8 @@ GPA (overall):
 
 GPA (major-related courses only):
 
+Field of Study: Computer Science (B.S.) and Public Policy (B.A.)
+
 ### Longmeadow High School
 Longmeadow, MA
 
@@ -31,6 +33,8 @@ August 2022 - June 2026
 GPA (Weighted): 4.375/5.0
 
 GPA (Unweighted): 3.752/4.0
+
+Field of Study: High School
 
 
 ## Volunteering
